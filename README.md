@@ -43,4 +43,4 @@ Ensure `corsheaders` is installed and `corsheaders.middleware.CorsMiddleware` ap
 
 ## CV upload
 
-The CV Matching page accepts PDF and DOCX files up to 10 MB and posts multipart form data to `POST /api/cv/upload/` using the field `cv`. Example Django endpoint files are included in `django-cv-upload-example/`. Follow its `SETUP.md` before expecting uploads to succeed. The upload UI does not yet parse or analyse the CV; that is a subsequent feature.
+The CV Matching page accepts PDF and DOCX files up to 10 MB and posts multipart form data to `POST /api/cv/upload/` using the field `cv`. Example Django endpoint files are included in `django-cv-upload-example/`. Follow its `SETUP.md` before expecting uploads to succeed. The upload UI  parsed or analyse the CV.
