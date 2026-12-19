@@ -1,2 +1,0 @@
-# career-intel-react
-
